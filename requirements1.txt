@@ -1,0 +1,12 @@
+# ============================================================
+#  ActivCluster — requirements.txt
+#  Install: pip install -r requirements.txt
+#  Run:     streamlit run app.py
+# ============================================================
+
+streamlit>=1.32.0
+scikit-learn>=1.4.0
+numpy>=1.24.0
+pandas>=2.0.0
+plotly>=5.18.0
+scipy>=1.11.0
